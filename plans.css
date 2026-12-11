@@ -1,0 +1,422 @@
+
+/* FITZONE - Membership Plans Page */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #ff3030;
+    --primary-dark: #d91e1e;
+    --background: #101010;
+    --card: #191919;
+    --text: #ffffff;
+    --muted: #b5b5b5;
+    --border: #303030;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+span {
+    color: var(--primary);
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(12, 12, 12, 0.97);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 78px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-btn {
+    background: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+
+.plans-hero {
+    min-height: 300px;
+    padding: 70px 8%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.78),
+                        rgba(0, 0, 0, 0.92)),
+        url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80');
+    background-position: center;
+    background-size: cover;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.plans-hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.plans-hero > p:last-child {
+    color: #dddddd;
+    max-width: 600px;
+    font-size: 15px;
+}
+
+/* Membership Cards */
+
+.plans-section {
+    padding: 80px 8%;
+}
+
+.plan-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.plan-card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 40px 28px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+.plan-card.featured {
+    border: 2px solid var(--primary);
+    background: linear-gradient(180deg, #241515, #191919);
+}
+
+.popular {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 5px 14px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.plan-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: rgba(255, 48, 48, 0.12);
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.plan-card h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.plan-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.price {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.price span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.plan-card ul {
+    text-align: left;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.plan-card li {
+    color: #dddddd;
+    font-size: 13px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.plan-card li::first-letter {
+    color: var(--primary);
+}
+
+/* Buttons */
+
+.plan-btn {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+    color: white;
+    background: transparent;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: var(--primary);
+    transform: translateY(-2px);
+}
+
+.featured .plan-btn {
+    background: var(--primary);
+}
+
+.featured .plan-btn:hover {
+    background: var(--primary-dark);
+}
+
+.price-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* Benefits */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 65px 8%;
+    background: #151515;
+    border-top: 1px solid var(--border);
+}
+
+.benefit {
+    padding: 20px;
+    text-align: center;
+}
+
+.benefit span {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.benefit h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.benefit p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+    padding: 40px 8% 25px;
+    background: #090909;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+footer > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+footer .copyright {
+    border-top: 1px solid var(--border);
+    margin-top: 25px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .plans-section {
+        padding: 65px 5%;
+    }
+
+    .plan-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 35px;
+    }
+
+    .benefits {
+        padding: 50px 5%;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-btn {
+        padding: 8px 12px;
+    }
+
+    .plans-hero {
+        min-height: 260px;
+        padding: 55px 6%;
+    }
+
+    .plans-hero h1 {
+        font-size: 34px;
+    }
+
+    .plans-hero > p:last-child {
+        font-size: 13px;
+    }
+
+    .plans-section {
+        padding: 55px 6%;
+    }
+
+    .plan-container,
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-card {
+        padding: 35px 24px;
+    }
+
+    .benefits {
+        padding: 35px 6%;
+        gap: 10px;
+    }
+
+    footer {
+        padding: 35px 6% 20px;
+    }
+}

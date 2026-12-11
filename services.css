@@ -1,0 +1,181 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #080808;
+    border-bottom: 2px solid #ff4500;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff4500;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff4500;
+}
+
+/* Services Section */
+.services-section {
+    padding: 70px 7%;
+    min-height: 85vh;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-heading h1 span {
+    color: #ff4500;
+}
+
+.section-heading p {
+    color: #bbb;
+    font-size: 16px;
+}
+
+/* Service Cards */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #1c1c1c;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff4500;
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.service-card h2 {
+    color: #ff4500;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #ccc;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.service-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #ff4500;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.service-btn:hover {
+    background: #d83a00;
+}
+
+/* Footer */
+.footer {
+    background: #080808;
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+    border-top: 1px solid #333;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        padding: 20px 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .services-section {
+        padding: 45px 5%;
+    }
+
+    .section-heading h1 {
+        font-size: 30px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+}

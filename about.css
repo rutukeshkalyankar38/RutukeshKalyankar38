@@ -1,0 +1,475 @@
+
+/* =================================
+   FITZONE - ABOUT PAGE STYLES
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #ff3030;
+    --primary-dark: #d91e1e;
+    --background: #101010;
+    --card: #191919;
+    --text: #ffffff;
+    --muted: #b5b5b5;
+    --border: #303030;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+span {
+    color: var(--primary);
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+/* Navigation Bar */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(12, 12, 12, 0.97);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 78px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e0e0e0;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-btn {
+    background: var(--primary);
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* About Hero */
+
+.about-hero {
+    min-height: 390px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+        rgba(0, 0, 0, 0.94),
+        rgba(0, 0, 0, 0.60)),
+        url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 680px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-content > p:not(.section-label) {
+    color: #dedede;
+    max-width: 570px;
+    margin-bottom: 28px;
+}
+
+/* About Us */
+
+.about-section {
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+.about-content h2,
+.features-content h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.about-content > p:not(.section-label) {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+/* Mission and Vision */
+
+.mission-section {
+    padding: 85px 8%;
+    background: #151515;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+}
+
+.mission-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.mission-card {
+    padding: 30px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.card-number {
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.mission-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Why Choose Us */
+
+.features-section {
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.features-content h2 {
+    margin-bottom: 30px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.feature-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 48, 48, 0.12);
+    color: var(--primary);
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.feature-item h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.feature-item p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.features-image {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.features-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.features-image:hover img {
+    transform: scale(1.04);
+}
+
+/* Call To Action */
+
+.cta-section {
+    padding: 75px 8%;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.88)),
+        url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80');
+    background-position: center;
+    background-size: cover;
+}
+
+.cta-section h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.cta-section > p:not(.section-label) {
+    color: #dddddd;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+.footer {
+    padding: 40px 8% 22px;
+    text-align: center;
+    background: #090909;
+    border-top: 1px solid var(--border);
+}
+
+.footer > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer .copyright {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 11px;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .about-section,
+    .features-section {
+        gap: 30px;
+        padding: 70px 5%;
+    }
+
+    .mission-section {
+        padding: 70px 5%;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 15px 4%;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 10px 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-btn {
+        padding: 8px 12px;
+    }
+
+    .about-hero {
+        min-height: 350px;
+        padding: 65px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .about-section,
+    .features-section {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .mission-section {
+        padding: 60px 6%;
+    }
+
+    .mission-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features-image img {
+        height: 300px;
+    }
+
+    .cta-section {
+        padding: 60px 6%;
+    }
+
+    .footer {
+        padding: 35px 6% 20px;
+    }
+}
